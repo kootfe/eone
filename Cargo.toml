@@ -1,0 +1,32 @@
+[package]
+name = "eone"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+authors = ["Mert Eren Çimen"]
+description = "Desktop equipment inventory and asset management system for surveying companies."
+readme = "README.md"
+repository = "https://github.com/kootfe/eone"
+homepage = "https://github.com/kootfe/eone"
+documentation = "https://github.com/kootfe/eone"
+keywords = [
+    "inventory",
+    "asset-management",
+    "sqlite",
+    "desktop",
+    "egui",
+]
+categories = [
+    "gui",
+    "database",
+]
+publish = false
+
+[dependencies]
+chrono = "0.4.45"
+dirs = "6.0.0"
+eframe = "0.35.0"
+rusqlite = { version = "0.40.1", features = ["bundled"] }
+
+[build-dependencies]
+winres = "0.1.12"
